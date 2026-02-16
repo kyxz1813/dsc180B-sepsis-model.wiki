@@ -15,13 +15,13 @@ sepsis-model/
 │  │  ├─ 03_mv_icd9_patients.sql
 │  │  ├─ 04_mv_management_view_data.sql
 │  │  ├─ 05_mv_measurements.sql
-|  |  └─ 06_elihauxer_quan_from_cohort.sql
+│  │  └─ 06_elihauxer_quan_from_cohort.sql
 │  └─ OtherSQL/
 ├─ src/sepsis/                     # importable python package (logic lives here)
 │  ├─ pipelines/                   # 01→.. orchestration that calls SQL or Py steps
 │  ├─ features/                    # Elixhauser flags, SOFA, etc.
 │  ├─ clustering/
-|  |  └─ subgroup_discovery.R
+│  │  └─ subgroup_discovery.R
 │  ├─ eval/                        # metrics & plots
 │  └─ utils/                       # io, logging, config loader
 ├─ models/                  
