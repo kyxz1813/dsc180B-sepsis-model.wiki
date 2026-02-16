@@ -1,3 +1,4 @@
+```bash
 sepsis-model/
 ├─ README.md
 ├─ .gitignore
@@ -39,3 +40,4 @@ sepsis-model/
    ├─ PULL_REQUEST_TEMPLATE.md
    ├─ ISSUE_TEMPLATE.md
    └─ CODEOWNERS
+```
